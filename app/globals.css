@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #06142E;
+  --color-deep-blue: #08245C;
+  --color-primary-blue: #2563EB;
+  --color-light-blue: #60A5FA;
+  --color-muted: #64748B;
+  --color-light-bg: #F8FAFC;
+  
+  --radius-2xl: 1rem;
+
+  --animate-infinite-scroll: scroll 40s linear infinite;
+  --animate-cinematic: cinematic 20s ease infinite;
+
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @keyframes cinematic {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #06142E;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+.bg-navy-gradient {
+  background: linear-gradient(135deg, #06142E 0%, #08245C 100%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-light-blue to-primary-blue;
+}
+
+
