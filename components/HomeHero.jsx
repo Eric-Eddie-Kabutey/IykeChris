@@ -4,7 +4,7 @@ import Header from './Header';
 
 const HomeHero = () => {
   return (
-    <section className="relative max-h-auto flex flex-col justify-between overflow-hidden bg-blue-950 m-2 rounded-xl">
+    <section className="relative max-h-auto flex flex-col justify-between overflow-hidden bg-blue-950 m-2 rounded-3xl">
       <Header />
 
       {/* Background Image with Overlay */}
@@ -32,7 +32,7 @@ const HomeHero = () => {
               <span>Trusted Technology Partner in Nigeria</span>
             </div>
 
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-white ">
+            <h1 className="max-w-4xl text-4xl md:text-5xl lg:text-6xl font-normal text-white font-serif">
               Smart IoT, Reliable <br />
               <span className="text-light-blue">Hardware</span> & Scalable <br />
               <span className="text-light-blue">Software</span> Solutions
@@ -47,7 +47,7 @@ const HomeHero = () => {
               </Button>
             </div>
 
-            <p className="text-white font-thin text-lg md:text-2xl max-w-[590px] leading-relaxed pt-4">
+            <p className="text-white/70 text-xl md:text-2xl font-light max-w-3xl leading-relaxed">
               From intelligent IoT deployments and enterprise hardware to custom digital platforms — IYKE Chris Computers delivers end-to-end technology solutions that power your business forward.
             </p>
           </div>

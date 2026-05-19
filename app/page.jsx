@@ -2,6 +2,7 @@ import { siteData } from '@/constants/data';
 import HomeHero from '@/components/HomeHero';
 import StorySection from '@/components/StorySection';
 import UseCaseSection from '@/components/UseCaseSection';
+import AboutVideo from '@/components/AboutVideo';
 import SectionTitle from '@/components/SectionTitle';
 import { SolutionCard, ProductCard, ArticleCard } from '@/components/Cards';
 import CTASection from '@/components/CTASection';
@@ -20,9 +21,15 @@ export default function Home() {
       {/* Use Case Section */}
       <UseCaseSection />
 
+      {/* Story Section */}
+      <StorySection />
+
+      {/* About Video and Stats Grid Section */}
+      <AboutVideo />
+
 
       {/* Solutions Highlights */}
-      <section className="py-24 bg-white">
+      {/* <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <SectionTitle
             subtitle="What we do"
@@ -35,7 +42,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Top Selling Products */}
       <section className="py-24 bg-light-bg">
@@ -57,7 +64,7 @@ export default function Home() {
       </section>
 
       {/* Brief Company Intro / Video Placeholder */}
-      <section className="py-24 bg-white overflow-hidden">
+      {/* <section className="py-24 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="relative">
             <div className="absolute -top-10 -left-10 w-40 h-40 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
@@ -88,7 +95,7 @@ export default function Home() {
             <Button href="/about" className="mt-8">Read Our Story</Button>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Insights / Case Studies */}
       <section className="py-24 bg-light-bg">
